@@ -1,0 +1,4 @@
+aiogram
+edge-tts
+deep-translator
+aiohttp
